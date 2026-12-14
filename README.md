@@ -1,6 +1,6 @@
 # CySA+ Tile
 
-A standalone landing page for CompTIA CySA+ (CS0-003) resources — part
+A standalone landing page for CompTIA CySA+ (CS0-004) resources — part
 of the **Cyber Warrior Program**. Royal Blue background matching the
 [Cyber Warrior Command Center](https://rafikiscyent888.github.io/Cyber-Warrior-Command-Center-2.0/),
 with a single Blood Red "CySA+" tile linking out to:
